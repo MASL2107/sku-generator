@@ -1,5 +1,3 @@
-# sku-generator
-Automated SKU generation system integrated with Odoo v18 — Python + Pandas
 # SKU Generator for Odoo v18
 
 Automated system for generating unique 7-digit SKU codes from product catalogs, integrated with **Odoo v18** via structured Excel files.
